@@ -553,6 +553,11 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/10 v0.15.60～v0.15.61</span>
+        <div class="log-dot"></div>
+        <span class="log-text">提供奇美週訂單給 ERP-Hub 自動派車試算；工站彙總 Excel 依生管回饋調整：封口／貼標時間改依內包裝包數比例分攤（不再平均分），拿掉一直空白的「包裝袋」欄（那只是領用表），內包裝產出改標「產出(包)」。</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">12/8 v0.15.51～v0.15.55</span>
         <div class="log-dot"></div>
         <span class="log-text">新增「電子料卡」：每個原料批號一張 QR 牌子夾在物料上，倉庫用直式平板掃描就能登打領料、退料、NG 處置，庫存（帳上／可用）自動計算，紀錄只能作廢不能刪；不寫入 ERP，ERP 仍是財務帳唯一正本，並可下載含流水帳的 ISO 收發料單（PDF／Excel，超過 30 列自動續頁）。內包裝依現場回饋修正：奇美產量可到小數兩位、整批只有一包時只做首件檢查、10KG 品項尾包的末件重量預設帶尾包重。</span>
@@ -1171,6 +1176,11 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/10 v1.18.67～v1.18.69</span>
+        <div class="log-dot"></div>
+        <span class="log-text">打樣品項原料價格：改報價區間會自動重查、切回報價頁也會重查（開著的報價單不用重開），警告會標出查的是哪段區間；修正同名原料掛在其他報價品名時被誤判成「沒有維護」。（茄子個案仍在追查中）</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">11/30 v1.18.51</span>
         <div class="log-dot"></div>
         <span class="log-text">新增「新品號／新門店」Mail 通知：每天比對 ERP 近期銷貨，品號資料庫或品牌主檔還沒建檔的品號與門店寄 Mail 提醒，每筆只通知一次。</span>
@@ -1600,6 +1610,11 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/3～12/10 v0.12.82～v0.12.90</span>
+        <div class="log-dot"></div>
+        <span class="log-text">運費預估改客戶名單制（指定專車、內轉／自取不計運費），國定假日內建公開資料，進貨運費帳單自動分類供應商；工具頁新增「奇美派車試算」：依每天箱數決定派什麼車、算運費，差一點就能換小車時建議跟奇美溝通提早併單；生管系統上傳（或改版）奇美週訂單後自動試算，寄 Mail 附 Excel（仿客服手做格式）給客服與協理，內文列合計公斤、比上一週、每公斤運費，改版會標第幾版。</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">12/2 v0.12.55～v0.12.57</span>
         <div class="log-dot"></div>
         <span class="log-text">新增原料／半成品（含客供料）報廢明細，依 ERP 報廢單（單別 1106）帶出批號、數量、供應商與到貨日；修正單別對照（1102 是樣品退料單不是報廢），物質流分析的原料報廢只認報廢單，成品報廢倉先不納入。另附 ERP 單別探針工具。</span>
@@ -2009,6 +2024,11 @@
       <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
     </div>
     <div class="changelog">
+      <div class="log-item">
+        <span class="log-date">12/10 v1.9.9～v1.9.10</span>
+        <div class="log-dot"></div>
+        <span class="log-text">LINE 推播額度用完、發不出去時自動改寄 Mail（群組通知、審核通知、管理員通知都適用）；集中通知可夾帶附件（只隨 Mail 寄出）。</span>
+      </div>
       <div class="log-item">
         <span class="log-date">11/30 v1.9.4～v1.9.6</span>
         <div class="log-dot"></div>
