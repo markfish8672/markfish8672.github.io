@@ -553,6 +553,11 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/10 v0.15.62～v0.15.63</span>
+        <div class="log-dot"></div>
+        <span class="log-text">接收客服從報價管理系統送來的奇美訂單（同一週就地覆蓋、已標的預作保留、備註「待核對」）；奇美訂單改以客服送的為準，生管上傳入口保留當備援，若客服已送過同期間的訂單會先提醒、確認後才取代，不會變成兩份。</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">12/10 v0.15.60～v0.15.61</span>
         <div class="log-dot"></div>
         <span class="log-text">提供奇美週訂單給 ERP-Hub 自動派車試算；工站彙總 Excel 依生管回饋調整：封口／貼標時間改依內包裝包數比例分攤（不再平均分），拿掉一直空白的「包裝袋」欄（那只是領用表），內包裝產出改標「產出(包)」。</span>
@@ -1176,6 +1181,11 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/10 v1.18.71～v1.18.74</span>
+        <div class="log-dot"></div>
+        <span class="log-text">原料成本頁當月還沒維護的格子改顯示灰色「沿用・未維護」上次價格（不再誤當成當月價，打樣會正確提示沒維護）；工具新增「奇美派車試算」（客服用）：上傳奇美訂單 Excel 看每天箱數、派車、運費與提早併單建議，可改箱數、下載 Excel，按送出即寄信給客服與協理、訂單同步送到生管系統並通知生管核對。</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">12/10 v1.18.67～v1.18.69</span>
         <div class="log-dot"></div>
         <span class="log-text">打樣品項原料價格：改報價區間會自動重查、切回報價頁也會重查（開著的報價單不用重開），警告會標出查的是哪段區間；修正同名原料掛在其他報價品名時被誤判成「沒有維護」。（茄子個案仍在追查中）</span>
@@ -1609,6 +1619,11 @@
       <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
     </div>
     <div class="changelog">
+      <div class="log-item">
+        <span class="log-date">12/10 v0.12.91～v0.12.93</span>
+        <div class="log-dot"></div>
+        <span class="log-text">奇美派車試算改由客服在報價管理系統上傳：ERP-Hub 負責解析（客服整理版與生管版兩種 Excel 都讀得懂）、試算、寄信並把訂單送進生管系統，送出後另寄 Mail 通知生管核對；同一份內容不重寄，生管另外上傳的重疊訂單不再自動寄信。</span>
+      </div>
       <div class="log-item">
         <span class="log-date">12/3～12/10 v0.12.82～v0.12.90</span>
         <div class="log-dot"></div>
