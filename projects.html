@@ -2490,7 +2490,7 @@
       <div class="project-emoji">🛒</div>
       <div class="project-title-block">
         <div class="project-title">Web POS 系統</div>
-        <div class="project-desc">觸控螢幕友善的網頁收銀系統。支援商品大類與品項後台管理，前台可依大類篩選商品、現金結帳自動找零，預計串接 LINE Pay。</div>
+        <div class="project-desc">觸控螢幕友善的網頁收銀系統，用設定就能切換餐飲或零售。餐飲有桌號、口味選項、QR 點餐與出單；零售有條碼掃碼、庫存、規格、進貨與盤點；共用收款、班結日結、營運報表與會員。一店一套獨立部署，一行指令開新店。</div>
       </div>
     </div>
     <div class="tags">
@@ -2498,6 +2498,7 @@
       <span class="tag">D1 SQLite</span>
       <span class="tag">JavaScript</span>
       <span class="tag">LINE Pay（規劃中）</span>
+      <span class="tag">多業態模組</span>
     </div>
 
     <div class="changelog-toggle" onclick="toggleLog(this)">
@@ -2505,6 +2506,36 @@
       <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
     </div>
     <div class="changelog">
+      <div class="log-item">
+        <span class="log-date">12/12 V1.25.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">開店腳本：一行指令建好一家新店的獨立 Worker、資料庫、PIN 與店家設定（業態、店名、招牌色），可附餐飲或零售示範資料；另有更新全部店家、換 PIN、備份、銷毀。動到雲端前會先確認帳號、PIN 不落地、銷毀前自動備份。已用真實雲端帳號走過完整流程。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/12 V1.24.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">營運報表：營運總覽（營業額與前期比較、每日趨勢、時段高峰、收款方式、用餐方式、熱銷商品）與零售分析（毛利與毛利率、分類毛利、庫存金額、低庫存與缺貨、滯銷品）。毛利用銷售當下的成本快照計算，之後改進貨價不會改寫歷史。圖表為純 SVG，可點選看數字、可看表格。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/12 V1.23.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">零售進階：規格變體（尺寸×顏色矩陣一次產生，各規格有自己的條碼與庫存）、進貨單（供應商、單號、成本，可作廢沖回）、盤點單（開單記下庫存快照，盤點期間照常營業，結束只調整差異，支援掃碼累加）。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/12 V1.22.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">零售模組：商品 SKU 與條碼、POS 掃碼槍加入購物車、庫存即時扣減，退貨、作廢自動加回並留異動紀錄；低庫存提醒；後台庫存分頁（進貨、盤點、異動紀錄）。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/12 V1.21.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">業態與功能模組：同一套程式用設定切換餐飲業、零售業或兩者，模組沒開時 API 與頁面一律不可用，後台與 POS 自動隱藏對應功能；預設行為與原本相同。補上自動化測試作為改結構前的安全網。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/12 V1.20.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">店家品牌設定（店名、標語、招牌色，收據與出單跟著走）；顧客點餐頁換成招牌、遮陽棚、價目牌風格，送出訂單蓋「收到」印章。</span>
+      </div>
       <div class="log-item">
         <span class="log-date">11/8 V1.19.3～V1.19.11</span>
         <div class="log-dot"></div>
