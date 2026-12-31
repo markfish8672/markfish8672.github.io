@@ -553,6 +553,21 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/31 v0.17.3～v0.17.4</span>
+        <div class="log-dot"></div>
+        <span class="log-text">盤點表的原料產地改用品號＋批號比對，批號打錯時不會再帶到別的品項產地；過磅存檔時，產地與品名的本產／進口不符會先詢問。供應商查詢頁的週量預估加註缺貨期間可能高估。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/31 v0.16.98～v0.17.2</span>
+        <div class="log-dot"></div>
+        <span class="log-text">轉料紀錄可選「哪天剩的 → 哪天用」，也能指定合併生產裡的單張製令；修正客服改單或店名寫法不同時，追加訂單重複計算的問題。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/31 v0.16.94～v0.17.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">新增「每日出貨總表」：依出貨日彙總各品項數量與公斤，蔬菜、水果分開小計，可下載 Excel 與 PDF，每天早上自動寄送。</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">12/30 v0.16.92～v0.16.93</span>
         <div class="log-dot"></div>
         <span class="log-text">客戶COA（瓦城）：同一品項用到多個批號或多種原料時，每一批的採收日／輸入批號都會列出（原本只印最晚進貨的一批）；其中一批缺資料會警告。</span>
@@ -1760,6 +1775,11 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/31 v0.13.55～v0.13.56</span>
+        <div class="log-dot"></div>
+        <span class="log-text">新增採購單短交通知：預交日已過、短交超過一成的原料採購單，每天早上寄 Mail 給採購；採購單頁也有同一份清單，分 10 公斤以上／不到兩區，可依供應商或預交日排序。</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">12/30 v0.13.52～v0.13.54</span>
         <div class="log-dot"></div>
         <span class="log-text">提供報價系統宅配寄件所需的銷貨金額與銷退單；瓦城 COA 的預計用料加入客供料。</span>
@@ -2230,6 +2250,16 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/31 v1.16.1～v1.16.2</span>
+        <div class="log-dot"></div>
+        <span class="log-text">通知設定新增「採購單短交加寄」路由；每日通知還沒寄過也會先列在事件規則，並附中文名稱。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/31 v1.13.0～v1.16.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">新增桌面夥伴 Lucy：放在桌上的手機用語音報待辦、記事，喊名字就能叫醒；自然語音搭配嘴型，可換造型與時段場景、切換全身／半身，待辦可直接按完成。</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">12/10 v1.9.9～v1.9.10</span>
         <div class="log-dot"></div>
         <span class="log-text">LINE 推播額度用完、發不出去時自動改寄 Mail（群組通知、審核通知、管理員通知都適用）；集中通知可夾帶附件（只隨 Mail 寄出）。</span>
@@ -2667,6 +2697,11 @@
     </div>
     <div class="changelog">
       <div class="log-item">
+        <span class="log-date">12/31 測試版</span>
+        <div class="log-dot"></div>
+        <span class="log-text">開發「簡易版」（測試中）：小型店家用手機就能接單、現場點餐、設定菜單與售完，出單機自動出單；客人線上點餐可看訂單進度、改單與取消。另試做多店版，同一網址用店代號登入，各店資料分開，並有開店管理頁。</span>
+      </div>
+      <div class="log-item">
         <span class="log-date">12/12 V1.25.0</span>
         <div class="log-dot"></div>
         <span class="log-text">開店腳本：一行指令建好一家新店的獨立 Worker、資料庫、PIN 與店家設定（業態、店名、招牌色），可附餐飲或零售示範資料；另有更新全部店家、換 PIN、備份、銷毀。動到雲端前會先確認帳號、PIN 不落地、銷毀前自動備份。已用真實雲端帳號走過完整流程。</span>
@@ -2926,6 +2961,16 @@
       <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
     </div>
     <div class="changelog">
+      <div class="log-item">
+        <span class="log-date">12/31 v1.7.1～v1.7.2</span>
+        <div class="log-dot"></div>
+        <span class="log-text">員工編輯頁改成按「重設密碼」才會出現密碼欄，避免誤改；開到沒有權限的頁面改顯示提示，不再被登出。</span>
+      </div>
+      <div class="log-item">
+        <span class="log-date">12/31 v1.7.0</span>
+        <div class="log-dot"></div>
+        <span class="log-text">新增人員自主檢查表：選月份就能下載 Excel，自動帶入人員名單，週末與國定假日先填好，名單可在頁面維護。</span>
+      </div>
       <div class="log-item">
         <span class="log-date">12/21 v1.6.97～v1.6.98</span>
         <div class="log-dot"></div>
